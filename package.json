@@ -1,0 +1,1 @@
+{"name": "earth-digital-twin", "private": true, "dependencies": {"next": "latest", "react": "latest", "react-dom": "latest", "typescript": "latest", "@maplibre/maplibre-gl-js": "latest", "@supabase/supabase-js": "latest"}}
